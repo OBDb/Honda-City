@@ -1,0 +1,64 @@
+command_id: DB33.0105
+test_cases:
+- expected_values:
+    ECT: 38
+  response: 18DAF1010341054E
+- expected_values:
+    ECT: 40
+  response: |-
+    18DAF10103410550
+    18DAF10203410550
+    18DAF10603410550
+- expected_values:
+    ECT: 64
+  response: |-
+    18DAF10103410568
+    18DAF10603410568
+    18DAF10203410568
+- expected_values:
+    ECT: 71
+  response: |-
+    18DAF1010341056F
+    18DAF1020341056F
+    18DAF1060341056F
+- expected_values:
+    ECT: 74
+  response: |-
+    18DAF10103410572
+    18DAF10203410572
+    18DAF10603410572
+- expected_values:
+    ECT: 84
+  response: 18DAF1010341057C
+- expected_values:
+    ECT: 30
+  response: |-
+    18DAF10203410546
+    18DAF10103410546
+    18DAF10603410546
+- expected_values:
+    ECT: 71
+  response: |-
+    18DAF1020341056F
+    18DAF1060341056F
+- expected_values:
+    ECT: 81
+  response: |-
+    18DAF10203410579
+    18DAF10603410579
+    18DAF10103410579
+- expected_values:
+    ECT: 84
+  response: |-
+    18DAF1020341057C
+    18DAF1010341057C
+    18DAF1060341057C
+- expected_values:
+    ECT: 37
+  response: |-
+    18DAF1060341054D
+    18DAF1010341054D
+    18DAF1020341054D
+- expected_values:
+    ECT: 38
+  response: 18DAF1060341054E
