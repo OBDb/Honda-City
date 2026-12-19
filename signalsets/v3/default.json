@@ -50,7 +50,7 @@
     {"id": "CITY_EOT_VAR_3", "path": "Engine", "fmt": {"bix": 88,  "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature, variant 3"},
     {"id": "CITY_EOT_VAR_4", "path": "Engine", "fmt": {"bix": 112, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature, variant 4"}
   ]},
-{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2668"}, "freq": 1,
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2668"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "CITY_ELEC_MOTOR_LOAD_DA10", "path": "Engine", "fmt": {"bix": 216, "len": 8, "max": 100, "min": -100, "mul": 40, "div": 51, "add": -100, "unit": "percent" }, "name": "Electric motor load"}
   ]},
